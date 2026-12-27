@@ -196,13 +196,18 @@
 
   /* ---------- запуск ---------- */
   function draw() { cat = Math.min(cat, D.menu.length - 1); head(); tabs(); list(); places(); form(); bill(); }
+  /* фото остальных разделов тихо подгружаются заранее, чтобы раздел открывался сразу; на слабой связи и в экономии трафика не грузим */
+  function ahead() {
+    const n = navigator.connection; if (n && (n.saveData || /2g|3g/.test(n.effectiveType || ''))) return; const L = [...new Set(D.menu.flatMap(c => c.items).filter(i => i.i).map(i => /[/.]/.test(i.i) ? i.i : `img/b/${i.i}-s.webp`))]; let k = 0;
+    const next = () => { if (k >= L.length) return; const im = new Image(); im.fetchPriority = 'low'; im.onload = im.onerror = next; im.src = L[k++]; }; for (let q = 0; q < 3; q++) next();
+  }
   /* часы и вход загораются, когда до них долистали */
   function show() { const on = e => { if (e.id === 'adres') e.classList.add('vkl'); else { seen = true; hall.lit(e); } }; if (!('IntersectionObserver' in window)) { on($('#adres')); on($('.dial')); return; } const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { on(e.target); o.unobserve(e.target); } }), { threshold: .3 }); o.observe($('#adres')); o.observe($('.dial')); if ('ResizeObserver' in window) new ResizeObserver(() => hall.place()).observe($('#zakaz')); }
   load().then(d => {
     D = clean(d); try { cart = new Map(JSON.parse(mem('sessionStorage', BOX) || '[]').filter(([n]) => { const i = find(n); return i && !i.bar; })); } catch (e) { } draw(); document.fonts?.load('900 40px Name', 'Подвал').then(fit); document.fonts?.ready.then(grid); addEventListener('resize', () => { fit(); grid(); }); $$('a[href="#menu"]').forEach(a => { a.onclick = e => { e.preventDefault(); face(); }; }); swipe($('.list'), d => { if (D.menu[cat + d]) pick(cat + d); }); swipe(dlg, turn); let was = hour(); setInterval(() => { head(); if (hour() !== was) { was = hour(); form(); bill(); } }, 6e4);
     $('.f-name input').addEventListener('input', e => { when.name = e.target.value.trim(); bill(); }); $('form').addEventListener('submit', e => { e.preventDefault(); $('#otpravka').scrollIntoView(); });
     const big = $('.big'), set = on => { root.classList.toggle('big', on); big.setAttribute('aria-pressed', on); big.textContent = on ? 'Обычный' : 'Крупнее'; }; set(mem('localStorage', 'podval-big') === '1'); big.onclick = () => { const on = !root.classList.contains('big'); set(on); mem('localStorage', 'podval-big', on ? '1' : '0'); fit(); grid(); };
-    if ('IntersectionObserver' in window) new IntersectionObserver(es => { near = !es.at(-1).isIntersecting; float(); }, { rootMargin: '-40% 0px -35% 0px' }).observe($('.list')); root.classList.add('js'); brick.start(); show();
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => { near = !es.at(-1).isIntersecting; float(); }, { rootMargin: '-40% 0px -35% 0px' }).observe($('.list')); root.classList.add('js'); brick.start(); show(); const late = () => setTimeout(ahead, 700); document.readyState === 'complete' ? late() : addEventListener('load', late);
     if (location.hash.length > 1) setTimeout(() => document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' }), 80); window.__p = { get D() { return D; }, cart, when, message, short, pick, open: n => open(find(n)), shut };
   }).catch(e => { console.error(e); $('main').innerHTML = $('noscript').textContent; });
   /* живой просмотр из админки */
