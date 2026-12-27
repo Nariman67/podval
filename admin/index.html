@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Управление сайтом</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3ede2">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css?v=67957893">
+</head>
+<body>
+<form id="login" hidden autocomplete="on">
+  <h1>Подвал</h1><p class="lead"></p>
+  <input type="text" name="username" value="admin" autocomplete="username" hidden>
+  <label class="key" hidden>Код установки<input name="key" autocomplete="off" spellcheck="false"></label>
+  <label>Пароль<input name="password" type="password" autocomplete="current-password" required minlength="8"></label>
+  <button class="b main" type="submit">Войти</button><p class="err" role="alert"></p>
+</form>
+
+<div id="app" hidden>
+  <header><strong></strong><span class="state" role="status"></span><button class="b main" id="save" type="button" disabled>Сохранить</button></header>
+  <div id="demo" hidden>Пробная админка. Правки видны только в этом браузере, гости их не увидят. <button type="button" id="reset">Вернуть как было</button></div>
+  <main>
+    <div id="tabs" role="tablist"><button data-tab="menu" class="on" type="button" role="tab">Меню и цены</button><button data-tab="bar" type="button" role="tab">Название и контакты</button><button data-tab="places" type="button" role="tab">Кабинки и столы</button><button data-tab="safe" type="button" role="tab">Пароль</button></div>
+    <section data-p="menu"><div id="cats"></div><div id="items"></div><button class="b add" id="addItem" type="button">Добавить блюдо</button><details id="catbox"><summary>Раздел меню</summary><div></div></details></section>
+    <section data-p="bar" hidden></section>
+    <section data-p="places" hidden></section>
+    <section data-p="safe" hidden></section>
+  </main>
+  <aside><div class="phone"><iframe title="Как увидит гость" src="about:blank"></iframe></div><p>Так видит гость. Меняется сразу, пока печатаете.</p></aside>
+</div>
+<dialog id="photo"><form method="dialog"><h2>Фото блюда</h2><p>Загрузите своё фото или выберите готовое. Фото займёт пол-экрана: снимайте крупно, вертикально, на тёмном столе.</p><label class="b up">Загрузить фото<input type="file" accept="image/*" hidden></label><div class="lib"></div><div class="row"><button class="b" value="none" type="submit">Без фото</button><button class="b" value="" type="submit">Закрыть</button></div></form></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="admin.js?v=67957893"></script>
+</body>
+</html>

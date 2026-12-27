@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Подвал, бар с кабинками, Каспийск</title>
+<meta name="description" content="Подвал. Закажите стол и закуски заранее, к вашему приходу всё будет накрыто. Каспийск, Каспийская улица, 8, каждый день с 13:00 до 24:00.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3ede2">
+<meta property="og:url" content="https://nariman67.github.io/podval/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Подвал. Закажите стол и закуски заранее">
+<meta property="og:description" content="К вашему приходу всё будет накрыто. Каспийск, Каспийская, 8.">
+<meta property="og:image" content="https://nariman67.github.io/podval/img/og.jpg">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/main.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Main;src:url(fonts/main.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Name;src:url(fonts/name.woff2) format("woff2");font-weight:1 1000;font-display:swap}
+:root{--paper:#f3ede2;--card:#fbf8f1;--line:#d8ccb8;--ink:#1c130d;--soft:#584839;--dark:#140d09;--pad:clamp(20px,4vw,56px);--hh:84px;--th:66px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:21px;scroll-behavior:smooth;scroll-padding-top:var(--hh);-webkit-text-size-adjust:100%;background:var(--paper)}html.big{font-size:25px}
+body{font:500 1rem/1.45 Main,"Gill Sans",Arial,sans-serif;font-feature-settings:"lnum","kern";color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}button,input,select{font:inherit;font-feature-settings:inherit;color:inherit}button{cursor:pointer;background:none;border:0}img{display:block;max-width:100%}fieldset{border:0;min-width:0}[hidden]{display:none!important}
+:focus-visible{outline:3px solid #b9783a;outline-offset:4px}
+h2{font-size:clamp(2.300rem,5vw,4.200rem);line-height:1.04;font-weight:400;letter-spacing:-.012em;text-align:center;text-wrap:balance}
+.pad{padding:clamp(80px,11vw,170px) var(--pad) 0}
+.skip{position:absolute;left:12px;top:-90px;background:var(--ink);color:#fff;padding:12px 18px;z-index:30}.skip:focus{top:12px}
+.btn{display:inline-flex;flex-wrap:wrap;gap:0 .350em;align-items:center;justify-content:center;min-height:64px;padding:.600rem 2rem;border-radius:3px;background:var(--ink);color:#fbf6ec;font-size:1.100rem;font-weight:600;text-decoration:none;text-align:center;line-height:1.2;transition:background .3s,color .3s}.btn:hover{background:#40301f}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 1.500px currentColor}.btn.line:hover{background:var(--ink);color:#fbf6ec}.btn.pale{background:#fbf6ec;color:var(--ink)}.btn.pale:hover{background:#fff}
+.acts{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}.nb{white-space:nowrap}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:clamp(12px,2.200vw,34px);height:var(--hh);padding:0 var(--pad);background:var(--paper)}
+.logo{font-weight:600;font-size:1.700rem;letter-spacing:-.01em;text-decoration:none;line-height:1}.logo.long{font-size:1.120rem;max-width:11em;line-height:1.1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+nav{display:flex;gap:clamp(16px,2.400vw,38px);margin-left:auto}nav a{text-decoration:none;font-weight:550;padding:12px 0;background:linear-gradient(currentColor,currentColor) 50% 82%/0 1.500px no-repeat;transition:background-size .35s var(--ease)}nav a:hover{background-size:100% 1.500px}
+.mine{display:inline-flex;align-items:center;min-height:50px;padding:4px 20px;border-radius:3px;background:var(--ink);color:#fbf6ec;font-weight:600;text-decoration:none;white-space:nowrap}
+button.big{min-height:48px;padding:4px 14px;border-radius:3px;box-shadow:inset 0 0 0 1px var(--line);font-weight:550}button.big[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ink)}
+.tel{font-weight:650;font-size:1.150rem;text-decoration:none;white-space:nowrap;padding:.600rem 0}
+.vhod{position:relative;height:calc(100svh - var(--hh));min-height:560px;overflow:hidden;color:#fbf3e4;background:var(--dark) url(img/vhod-a.webp) 50% 30%/cover no-repeat}
+.vhod h1{position:absolute;inset:0;text-align:center;font:900 var(--fs,15vw)/1 Name,Impact,sans-serif;text-transform:uppercase;white-space:pre;color:transparent;background:url(img/vhod-b.webp) 50% 30%/cover no-repeat;-webkit-background-clip:text;background-clip:text;padding-top:var(--pt,8vw);filter:brightness(1.550) saturate(.92) drop-shadow(0 0 .1em rgba(255,214,160,.34));animation:light 1.600s .2s both}
+@keyframes light{0%{opacity:0}30%{opacity:.55}38%{opacity:.35}60%,100%{opacity:1}}
+.vhod::after{content:"";position:absolute;inset:36% 0 0;background:linear-gradient(transparent,rgba(16,9,5,.60) 42%,rgba(16,9,5,.92));pointer-events:none}
+.lead{position:absolute;z-index:2;left:0;right:0;bottom:clamp(26px,5.500vh,64px);padding:0 var(--pad);text-align:center;animation:up 1.200s .9s var(--ease) both}@keyframes up{0%{opacity:0;transform:translateY(24px)}}
+.lead h2{font-size:clamp(2.400rem,5.400vw,5rem)}.sub{margin:.700rem auto 1.500rem;font-size:1.200rem;color:#e9dcc6}.now{margin-top:1.100rem;color:#e0d0b6}.now::before{content:"";display:inline-block;width:.550em;height:.550em;border-radius:50%;margin-right:.550em;background:#a8947a;vertical-align:.06em}.now.on::before{background:#8fc27c}
+#menu{padding-top:clamp(70px,9vw,140px)}#menu>h2{padding:0 var(--pad)}.price-note{max-width:36em;margin:1rem auto 0;padding:0 var(--pad);text-align:center;color:var(--soft)}
+.tabs{position:sticky;top:var(--hh);z-index:12;display:flex;gap:clamp(8px,3.400vw,54px);justify-content:center;height:var(--th);margin-top:clamp(20px,3vw,44px);padding:0 14px;background:var(--paper);border-bottom:1px solid var(--line)}.tabs button{position:relative;padding:0 4px;font-size:clamp(1rem,1.500vw,1.250rem);font-weight:500;color:var(--soft);white-space:nowrap}.tabs button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--ink);transform:scaleX(0);transition:transform .45s var(--ease)}.tabs button[aria-selected=true]{color:var(--ink);font-weight:650}.tabs button[aria-selected=true]::after{transform:none}
+.view{display:flex;justify-content:center;gap:8px 30px;flex-wrap:wrap;margin-top:1.400rem}.view button{min-height:48px;padding:4px 2px;font-weight:550;color:var(--soft);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}.view button[aria-pressed=true]{color:var(--ink);font-weight:650;text-decoration:none}
+.list{outline:0;position:relative}
+.sp,#adres{display:grid;grid-template-columns:1fr 1fr;background:var(--paper)}.sp{height:clamp(560px,calc(100svh - var(--hh) - var(--th)),1000px)}
+.ph{position:relative;overflow:hidden;background:var(--dark)}.ph img{width:100%;height:100%;object-fit:cover}.ph.own::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 120px rgba(20,12,6,.35)}
+.tx{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px clamp(24px,4.500vw,84px)}
+.sp h3{font-size:clamp(2.600rem,5.500vw,5.800rem);line-height:.98;font-weight:400;letter-spacing:-.02em;text-wrap:balance}
+.sp .d{margin-top:1.200rem;font-size:1.250rem;line-height:1.4;color:var(--soft);max-width:24em;text-wrap:balance}
+.in{list-style:none;margin-top:1.400rem;font-size:1.250rem;line-height:1.5;color:var(--soft)}
+.sx{display:flex;justify-content:center;margin:1.900rem 0 1.800rem}.sx div{padding:0 clamp(20px,2.600vw,44px)}.sx div+div{border-left:1px solid var(--line)}.sx dt{color:var(--soft)}.sx dd{font-size:clamp(1.700rem,2.500vw,2.400rem);line-height:1.15;font-weight:500;white-space:nowrap}
+.sp .r{width:min(360px,100%);margin-top:1.900rem}.sx+.r{margin-top:0!important}
+.add{width:100%;min-height:66px;padding:.400rem 1.400rem;border-radius:3px;background:var(--ink);color:#fbf6ec;font-weight:600;font-size:1.150rem;transition:background .3s}.add:hover{background:#40301f}
+.step{display:flex;align-items:center;justify-content:space-between;width:100%;height:66px;border-radius:3px;box-shadow:inset 0 0 0 1.500px var(--ink);background:var(--card)}.step button{width:72px;height:100%;font-size:1.900rem;font-weight:400;line-height:1}.step output{min-width:2rem;text-align:center;font-weight:600;font-size:1.400rem}
+.only{color:var(--soft);font-size:1.150rem}
+.rest{position:relative;z-index:1;background:var(--paper);padding:clamp(50px,6vw,96px) var(--pad) 0}.rest>div{max-width:1000px;margin:0 auto}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto 220px;gap:4px 34px;align-items:center;padding:1.300rem 0;border-bottom:1px solid var(--line)}.it h3{font-size:clamp(1.600rem,2.400vw,2.200rem);font-weight:450;line-height:1.1}.it .d{color:var(--soft);margin-top:.200rem}.it .c{font-size:1.300rem;font-weight:550;white-space:nowrap;text-align:right}.it .c span{display:block;font-size:1rem;font-weight:500;color:var(--soft)}.it.pc{grid-template-columns:110px minmax(0,1fr) auto 220px}.it .mini{width:110px;height:110px;object-fit:cover;border-radius:3px;background:var(--dark)}.it .add,.it .step{min-height:58px;height:58px}.it .only{text-align:center}
+.end{position:relative;z-index:1;background:var(--paper);padding:clamp(40px,5vw,76px) var(--pad) 0;text-align:center}.end .btn{min-width:min(420px,100%)}
+@media(prefers-reduced-motion:no-preference){
+.js .ph img{transform:scale(1.090);transition:transform 2.200s var(--ease)}.js .see .ph img{transform:none}
+.js .sp .tx>*{opacity:0;transform:translateY(20px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.js .sp.see .tx>*{opacity:1;transform:none}.js .sp .tx>:nth-child(2){transition-delay:.08s}.js .sp .tx>:nth-child(3){transition-delay:.16s}.js .sp .tx>:nth-child(4){transition-delay:.24s}
+}
+@media(min-width:1021px) and (min-height:740px){html:not(.big) .sp{position:sticky;top:calc(var(--hh) + var(--th));box-shadow:0 -1px 0 var(--line)}}
+form{max-width:1240px;margin:clamp(36px,4.500vw,70px) auto 0;display:grid;grid-template-columns:1.500fr 1fr 1fr;gap:clamp(36px,4.500vw,64px) clamp(20px,3vw,44px)}legend{font-size:1.350rem;font-weight:500;margin-bottom:.800rem;padding:0}.f-place{grid-column:1/-1}.f-place legend{margin-inline:auto;font-size:clamp(1.700rem,2.800vw,2.500rem);font-weight:400}.f-name{grid-column:1/-1;width:min(560px,100%);margin-inline:auto}.f-name legend{margin-inline:auto}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;box-shadow:inset 0 0 0 1px #b8a68d;border-radius:3px}.opts button{min-height:64px;padding:.300rem .400rem;font-weight:550;line-height:1.2;border-radius:3px;transition:background .25s,color .25s}.opts button:nth-child(2){box-shadow:-1px 0 0 #b8a68d,1px 0 0 #b8a68d}.opts button[aria-pressed=true]{background:var(--ink);color:#fbf6ec;box-shadow:none}
+select,input{width:100%;min-height:64px;padding:.400rem 1.200rem;border:0;border-radius:3px;background:var(--card);box-shadow:inset 0 0 0 1px #b8a68d;font-size:1.200rem;font-weight:550}select{appearance:none;-webkit-appearance:none;padding-right:3rem;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m5 9 7 7 7-7' fill='none' stroke='%231c130d' stroke-width='1.800' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right 1rem center/1.300rem no-repeat}input{text-align:center}.other{display:block;margin-top:14px;color:var(--soft)}.other select{color:var(--ink);margin-top:4px}
+.f-num .step{height:64px;box-shadow:inset 0 0 0 1px #b8a68d}
+.f-place{scroll-margin-top:100px}.arcade{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2.200vw,34px)}.arcade button{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.3}.arcade .im{display:block;width:100%;aspect-ratio:4/5.400;overflow:hidden;border-radius:50% 50% 3px 3px/37% 37% 3px 3px;background:var(--dark);box-shadow:0 0 0 0 var(--ink);transition:box-shadow .3s var(--ease)}.arcade img{width:100%;height:100%;object-fit:cover;transition:transform 1.200s var(--ease)}.arcade button:hover img{transform:scale(1.050)}.arcade button[aria-pressed=true] .im{box-shadow:0 0 0 6px var(--paper),0 0 0 9px var(--ink)}
+.f-place b{display:block;font-weight:550;font-size:1.300rem;margin-top:1.100rem}.f-place small{display:block;font-size:1rem;color:var(--soft)}.arcade button::after,.any::after{content:"Выбрать";margin-top:.500rem;font-weight:600;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.500px}.arcade button[aria-pressed=true]::after{content:"Выбрано";text-decoration:none;background:var(--ink);color:#fbf6ec;padding:.120rem .900rem;border-radius:3px}
+.any{display:block;width:min(560px,100%);margin:2.200rem auto 0;padding:1rem 1.200rem;border-radius:3px;line-height:1.3;box-shadow:inset 0 0 0 1px #b8a68d;background:var(--card);transition:background .25s,color .25s}.any b{margin:0;font-size:1.200rem}.any::after{content:none}.any[aria-pressed=true]{background:var(--ink);color:#fbf6ec;box-shadow:none}.any[aria-pressed=true] small{color:#dccdb5}
+.bill{max-width:760px;margin:clamp(36px,4.500vw,64px) auto 0;background:var(--card);padding:clamp(28px,5vw,68px) clamp(22px,5vw,72px);text-align:center;box-shadow:0 1px 0 var(--line),0 30px 70px -40px rgba(50,30,14,.4)}.bill .when{font-size:clamp(1.700rem,3vw,2.500rem);font-weight:400;line-height:1.15;text-wrap:balance}.bill .who{color:var(--soft);margin-top:.600rem;font-size:1.150rem}.bill ul{list-style:none;margin:1.700rem 0 0;border-top:1px solid var(--line)}.bill li{display:grid;grid-template-columns:minmax(0,1fr) 168px 5.500rem;gap:8px 20px;align-items:center;padding:.850rem 0;border-bottom:1px solid var(--line);font-size:1.200rem;line-height:1.25;text-align:left}.bill li .step{height:54px}.bill li .step button{width:54px;font-size:1.600rem}.bill li .step output{font-size:1.200rem}.bill li em{font-style:normal;font-weight:600;white-space:nowrap;text-align:right}.bill .sum{display:flex;justify-content:space-between;align-items:baseline;font-size:1.300rem;margin-top:1.300rem}.bill .sum span:last-child{font-size:2.100rem;font-weight:500}.bill p.s{color:var(--soft);margin-top:.900rem}
+.send{max-width:760px;margin:1.500rem auto 0;text-align:center}.send .btn{width:100%;padding-inline:10px}.send .btn.main{min-height:80px;font-size:1.350rem}.after{margin-top:1rem;padding:1.100rem 1.300rem;background:#e4e8d6;color:#232d17;font-weight:550}.or{margin:1.900rem 0 .800rem;color:var(--soft)}.ways{margin-top:1.200rem;color:var(--soft)}.ways a{display:inline-block;padding:10px 12px;color:var(--ink);font-weight:600;text-underline-offset:5px}.note{margin-top:.400rem;color:var(--soft)}
+#adres{margin-top:clamp(80px,11vw,170px);min-height:min(calc(100svh - var(--hh)),940px)}#adres h2{font-size:clamp(2.200rem,4.300vw,4.300rem)}.hours{margin:1.100rem 0 1.800rem;font-size:1.200rem;color:var(--soft);max-width:22em}#adres .ph{min-height:420px}#adres .ph img{position:absolute;inset:0}#adres .tx{padding-block:60px}blockquote{margin-top:3rem;padding-top:2.200rem;border-top:1px solid var(--line);width:min(560px,100%)}.mark{font-size:1.300rem;font-weight:550}blockquote div{margin-top:.800rem;display:grid;gap:.350rem;color:var(--soft)}
+footer{background:var(--dark);color:#e6d9c4;text-align:center;padding:54px var(--pad) calc(54px + env(safe-area-inset-bottom))}.warn{font-weight:600;font-size:1.100rem}.legal{margin:.800rem auto 0;color:#bfae96;max-width:52em}
+.go{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:15;display:none;min-height:62px;align-items:center;justify-content:center;border-radius:3px;background:var(--ink);color:#fbf6ec;font-weight:600;font-size:1.100rem;text-decoration:none;box-shadow:0 0 0 1px rgba(251,246,236,.28),0 10px 30px rgba(30,16,6,.42)}
+.nojs{padding:40px 20px;text-align:center;font-size:1.300rem}
+@media(max-width:1020px){nav{display:none}.logo{margin-right:auto}.mine{display:none!important}.go{display:flex}form{grid-template-columns:1fr 1fr}.f-day{grid-column:1/-1}.sp h3{font-size:clamp(2rem,5vw,3.200rem)}.it{grid-template-columns:minmax(0,1fr) auto 180px;gap:4px 22px}.it.pc{grid-template-columns:96px minmax(0,1fr) auto 180px}}
+@media(max-width:759px){
+:root{--hh:62px;--th:54px}html{font-size:20px}html.big{font-size:24px}header{gap:8px;padding:0 14px}.logo{font-size:26px}.logo.long{font-size:18px}
+.tel{font-size:18px;background:var(--ink);color:#fbf6ec;padding:11px 14px;border-radius:3px;font-weight:600}.tel .n{display:none}.tel::before{content:"Позвонить"}button.big{font-size:17px;padding:4px 10px;min-height:46px}
+.vhod{min-height:480px;background-image:url(img/vhod-m-a.webp)}.vhod h1{background-image:url(img/vhod-m-b.webp)}.lead h2{font-size:clamp(2rem,10.500vw,3rem)}.sub{margin:.500rem auto 1.100rem;font-size:1.100rem}.lead .btn{flex:1 1 100%;min-height:60px}.acts{gap:10px}.now{margin-top:.800rem}
+.tabs{gap:0;justify-content:space-between;padding:0 12px;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{font-size:clamp(15px,4.600vw,20px);padding:0 clamp(2px,1.200vw,5px);flex:none}
+.sp,#adres{display:block;height:auto}.sp .ph{height:clamp(300px,54svh,520px)}.sp .tx{padding:30px 20px 64px}.sp h3{font-size:clamp(2.200rem,11vw,3rem)}.sp .d{margin-top:.800rem;font-size:1.150rem}.in{margin-top:.900rem;font-size:1.150rem;line-height:1.45}.sx{margin:1.300rem 0 1.300rem}.sx dd{font-size:1.800rem}.sp .r{width:100%;margin-top:1.300rem}
+.it{grid-template-columns:minmax(0,1fr) auto;gap:12px 16px}.it.pc{grid-template-columns:84px minmax(0,1fr) auto;align-items:start}.it .mini{width:84px;height:84px}.it .r{grid-column:1/-1}.rest{padding-top:0}.sp+.rest>div{border-top:1px solid var(--line)}
+form{grid-template-columns:1fr;gap:2rem}.arcade{grid-template-columns:1fr 1fr;gap:30px 14px}.f-place b{font-size:1.120rem;margin-top:.800rem}.any b{margin:0}
+.bill li{grid-template-columns:minmax(0,1fr) auto}.bill li .t{grid-column:1/-1}.bill li .step{width:168px}
+#adres .ph{height:66svh}#adres .tx{padding:44px 20px 60px}#adres .btn{flex:1 1 100%}
+}
+@media(max-width:360px){button.big{display:none}}
+html.big .tel .n{font-size:22px}@media(max-width:759px){html.big .arcade{grid-template-columns:1fr}}html.big .sp{height:auto;min-height:calc(100svh - var(--hh) - var(--th))}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{header,.go,.tabs,.acts,.send,form{display:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">Сразу к меню</a>
+<header>
+  <a class="logo" href="#top"></a>
+  <nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#zakaz">Стол и время</a><a href="#adres">Адрес</a></nav>
+  <a class="mine" href="#zakaz" hidden></a>
+  <button class="big" type="button" aria-pressed="false">Крупнее</button>
+  <a class="tel" data-tel></a>
+</header>
+
+<main>
+<section id="top" class="vhod"><h1></h1>
+  <div class="lead"><h2 class="slogan"></h2><p class="sub"></p><div class="acts"><a class="btn pale" href="#menu">Выбрать блюда</a><a class="btn line" data-tel></a></div><p class="now"></p></div>
+</section>
+
+<section id="menu"><h2>1. Выберите блюда</h2><p class="price-note"></p>
+  <div class="view" role="group" aria-label="Как показать меню"><button type="button" data-v="">Крупно, с фото</button><button type="button" data-v="1">Списком</button></div>
+  <div class="tabs" role="tablist" aria-label="Разделы меню"></div>
+  <div class="list" role="tabpanel" tabindex="-1"></div></section>
+
+<section id="zakaz" class="pad"><h2>2. Назначьте время</h2>
+  <form autocomplete="on" novalidate>
+    <fieldset class="f-day"><legend>День</legend><div class="opts"></div><label class="other" hidden>Выберите день<select></select></label></fieldset>
+    <fieldset class="f-time"><legend>Во сколько придёте</legend><label><select aria-label="Время"></select></label></fieldset>
+    <fieldset class="f-num"><legend>Сколько человек</legend><div class="step"></div></fieldset>
+    <fieldset class="f-place" id="kabinki"><legend>Где сесть</legend><div class="arcade"></div><button class="any" type="button" data-v=""><b>Любое свободное место</b><small>Администратор подберёт сам</small></button></fieldset>
+    <fieldset class="f-name"><legend>Ваше имя</legend><label><input name="name" autocomplete="given-name" maxlength="40" aria-label="Ваше имя"></label></fieldset>
+  </form></section>
+
+<section id="otpravka" class="pad"><h2>3. Отправьте заказ</h2>
+  <div class="bill" aria-live="polite"></div>
+  <div class="send"><a class="btn main"></a><p class="after" hidden role="status"></p><p class="or">Удобнее голосом? Позвоните и прочитайте заказ с экрана</p><a class="btn line call" data-tel></a><p class="ways"></p><p class="note demo" hidden>Это пример сайта. Сообщение придёт в настоящий бар.</p></div></section>
+
+<section id="adres"><div class="ph"><img src="img/lestnica.webp" alt="Лестница вниз ко входу в бар" loading="lazy" width="1200" height="1320"></div>
+  <div class="tx"><h2 class="addr"></h2><p class="hours"></p><div class="acts"><a class="btn g2" target="_blank" rel="noopener">Маршрут в 2ГИС</a><a class="btn line ya" target="_blank" rel="noopener">Яндекс Карты</a></div>
+  <blockquote><p class="mark"></p><div></div></blockquote></div></section>
+</main>
+
+<footer><p class="warn">Чрезмерное употребление алкоголя вредит вашему здоровью. 18+</p><p class="legal"></p></footer>
+<a class="go" href="#zakaz" hidden></a>
+<script type="application/json" id="content">{"v":1,"name":"Подвал","slogan":"Закажите стол и закуски заранее","sub":"К вашему приходу всё будет накрыто","phone":"+79634123933","open":13,"close":24,"service":12,"address":"Каспийская, 8","city":"Каспийск","map2gis":"https://2gis.ru/kaspiysk/firm/70000001082662222","mapYandex":"https://yandex.ru/maps/?rtext=~42.908408,47.609245","places":[{"full":"Чёрная кабинка","d":"Кожаный диван, экран, своя дверь","img":"place-black"},{"full":"Синяя кабинка","d":"Бархат, подушки и нарды","img":"place-blue"},{"full":"Стол за шторой","d":"Плотная штора, тихий угол","img":"place-curtain"},{"full":"Стол в зале","d":"Высокие диваны за рейками","img":"place-hall"}],"menu":[{"t":"Сеты","items":[{"n":"Пивная тарелка 1","d":"Нухут, охотничий сыр, охотничья и сушёная колбаса, фри, желудки","w":"850 г","p":1290,"i":"set-1"},{"n":"Пивная тарелка 2","d":"Нухут, картофель по-деревенски, лапша во фритюре, куриная колбаса, сердечки, наггетсы","w":"900 г","p":1190,"i":"set-2"},{"n":"Пивная тарелка 3","d":"Сулугуни, стрипсы и креветки в панировке, жареный кальмар, арахис","w":"800 г","p":1490,"i":"set-3"},{"n":"Ужин охотника","d":"Сушёное мясо, сушёная колбаса, жареный нухут, охотничий сыр и колбаса","w":"650 г","p":1690,"i":"hunter"},{"n":"Ассорти из колбас","d":"Куриная, мюнхенская, охотничья, сушёная, баварская","w":"500 г","p":1090,"i":"assorti"}]},{"t":"С огня","items":[{"n":"Нухут с сердечками","d":"Нухут и куриные сердечки","w":"400 г","p":420,"i":"nuhut-fry"},{"n":"Мюнхенские колбаски","d":"Колбаски на гриле, острый соус","w":"300 г","p":490,"i":"munich"},{"n":"Охотничьи сосиски","d":"Сосиски на гриле с травами","w":"300 г","p":450,"i":"grill"},{"n":"Баварские сосиски","d":"Обжарены до корочки, горчица","w":"320 г","p":520,"i":"bavar"},{"n":"Острые крылышки","d":"Куриные крылышки, кунжут, лимон","w":"350 г","p":480,"i":"wings"},{"n":"Креветки","d":"Отварные или жареные","w":"400 г","p":690,"i":"shrimp"},{"n":"Мойва жареная","d":"Мелкая рыба, жаренная целиком","w":"300 г","p":390,"i":"smallfish"},{"n":"Нухут жареный","d":"Жареный горох со специями","w":"200 г","p":220,"i":"nuhut-tray"},{"n":"Нухут варёный","d":"Отварной горох с солью","w":"200 г","p":190,"i":"nuhut-boil"},{"n":"Нухут с сушёным мясом","d":"Горох и сушёное мясо","w":"300 г","p":460,"i":""},{"n":"Сыр «Охота» жареный","d":"Сыр в хрустящей панировке, соус","w":"250 г","p":390,"i":"cheese"},{"n":"Куриные сердечки","d":"Жареные куриные сердечки","w":"200 г","p":350,"i":""},{"n":"Желудки","d":"Жареные куриные желудки","w":"150 г","p":320,"i":""},{"n":"Гренки","d":"Обжаренный хлеб с чесноком","w":"150 г","p":180,"i":"grenki"},{"n":"Лапша","d":"Жареная лапша с перцем","w":"200 г","p":250,"i":"noodles"}]},{"t":"Сушёное","items":[{"n":"Вобла","d":"Вяленая, целиком","w":"1 шт.","p":250,"i":"vobla"},{"n":"Сушёное мясо","d":"Говядина, тонкая нарезка","w":"100 г","p":550,"i":"drymeat"},{"n":"Сушёная колбаса","d":"Говядина, пряности","w":"100 г","p":420,"i":"drysausage"},{"n":"Мясные чипсы","d":"Тонкие ломтики сушёной говядины","w":"80 г","p":390,"i":"jerky"},{"n":"Лещ","d":"Вяленый, целиком","w":"1 шт.","p":450,"i":"lesh"},{"n":"Шамайка","d":"Каспийская рыба, вяленая","w":"100 г","p":380,"i":"shamaika"},{"n":"Кутум","d":"Каспийская рыба, вяленая","w":"100 г","p":520,"i":""},{"n":"Анчоус","d":"Мелкая солёная рыба, сушёная","w":"80 г","p":210,"i":"anchous"},{"n":"Курдюк","d":"Сушёный, тонкая нарезка","w":"100 г","p":330,"i":""}]},{"t":"К столу","items":[{"n":"Фисташки","d":"Жареные, солёные","w":"100 г","p":320,"i":"pistachio"},{"n":"Корочки","d":"Хлебные корочки, поджаренные","w":"120 г","p":160,"i":"korki"},{"n":"Арахис","d":"Жареный, солёный","w":"100 г","p":150,"i":"peanut"},{"n":"Чипсы","d":"Картофельные","w":"100 г","p":190,"i":"chips"}]},{"t":"Напитки","items":[{"n":"Пиво","d":"Сорта и объём подскажут в баре. Только 18+","w":"","p":0,"i":"","bar":1},{"n":"Безалкогольное","d":"Спросите в баре","w":"0,5 л","p":150,"i":"lemonade","bar":1}]}],"reviews":["Нухуд с сердечками однозначно всегда заказываем","Четкое место","Еда вкусная, вежливый персонал","Очень вкусно и самые доступные цены"],"rating":"4,8","votes":32,"legal":"","demo":true,"way":"sms","max":"","primer":true}</script>
+<script src="js/app.js?v=67957893" defer></script>
+<noscript><p class="nojs">Чтобы заказать, позвоните: <a href="tel:+79634123933">+7 963 412-39-33</a>. Каспийск, Каспийская улица, 8, каждый день с 13:00 до 24:00.</p></noscript>
+</body>
+</html>
